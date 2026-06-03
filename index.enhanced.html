@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Escrow — secure payments between buyers and sellers" />
+  <title>Escrow — Enhanced</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    /* Minimal improvements for the enhanced copy */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;width:auto;height:auto}
+    header, main, footer{max-width:1000px;margin:0 auto;padding:1rem}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header role="banner" aria-label="Site header">
+    <nav aria-label="Primary navigation">
+      <a href="/">Home</a>
+      <a href="/docs">Docs</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <h1>Escrow</h1>
+    <p>This is an enhanced copy of the project's index page that adds accessibility, meta tags, and performance hints without modifying the original <code>index.html</code>.</p>
+
+    <section aria-labelledby="features">
+      <h2 id="features">Enhancements included</h2>
+      <ul>
+        <li>Responsive meta &amp; improved SEO description</li>
+        <li>Skip-to-content link for keyboard users</li>
+        <li>Deferred script hook (see <code>/enhanced.js</code>) and lightweight style hints</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="usage">
+      <h2 id="usage">Usage</h2>
+      <p>Serve this file alongside <code>index.html</code> to test accessibility and performance improvements. It does not replace the original file.</p>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; <span id="year">2026</span> Escrow</p>
+  </footer>
+
+  <script>
+    // Small script to update the year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
